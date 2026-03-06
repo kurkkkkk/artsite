@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Cart</title>
+
+<link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container header-container">
+
+<div class="logo">
+<img src="fotos/logo.png">
+<h1>MadeToWear</h1>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="cart-icon" onclick="goToCart()">
+🛒 <span id="cartCount">0</span>
+</div>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<h2 class="title">Your Cart</h2>
+
+<div id="cartItems"></div>
+
+<p class="total" id="totalPrice"></p>
+
+<a href="checkout.html" class="button">Checkout</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
